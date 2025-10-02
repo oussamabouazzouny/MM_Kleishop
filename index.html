@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MM_Kleishop - Bijoux & Parfums d'Exception</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#">
+                <img src="https://i.postimg.cc/ZRF0tpFP/510503908-17864667258417755-4952023546391532941-n.jpg" alt="Logo MM_Kleishop" class="logo">
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#produits">Bijoux</a></li>
+                    <li><a href="#cadeaux">Packs Cadeaux</a></li>
+                    <li><a href="#suivi">Suivi Commande</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero-banner">
+            <div class="hero-content">
+                <h1>L'Élégance qui vous sublime</h1>
+                <p>Découvrez nos collections uniques de bijoux et parfums.</p>
+                <div class="shipping-info">
+                    <span>Livraison rapide 🚚 & Gratuite 🔥</span>
+                    <span>Paiement à la livraison 💵</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="produits" class="container section">
+            <h2 class="section-title">Nos Bijoux d'Exception</h2>
+            <p class="section-subtitle">Survolez l'image pour découvrir chaque détail.</p>
+            
+            <div class="product-showcase">
+                <div class="product-image-container">
+                    <img src="https://i.postimg.cc/Ghxqp5zG/bijou-01.webp" alt="Collier Éclat d'Or" class="product-image-interactive">
+                </div>
+                
+                <div class="product-info" data-product-name="Collier Éclat d'Or">
+                    <h3>Collier "Éclat d'Or"</h3>
+                    <p>Un bijou fin et délicat, plaqué or 18 carats. Parfait pour toutes les occasions, il ajoute une touche de lumière à votre style.</p>
+                    <span class="price">450 MAD</span>
+                    <div class="buttons-container">
+                        <button class="whatsapp-button">Commander via WhatsApp</button>
+                        <button class="email-button">Commander par Email</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="categories" class="container section">
+            <h2 class="section-title">Explorez nos Catégories</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <img src="bijou_01.jpg" alt="Bijoux">
+                    <h3>Bijoux</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=1904&auto=format&fit=crop" alt="Parfums">
+                    <h3>Parfums</h3>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1571062334333-28233857d45e?q=80&w=1939&auto=format&fit=crop" alt="Packs Cadeaux">
+                    <h3>Packs Cadeaux</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="cadeaux" class="gift-section section">
+            <div class="container">
+                <h2 class="section-title">Sublimez-la : Nos Coffrets Cadeaux</h2>
+                <p class="section-subtitle">La solution idéale pour apporter de la joie au cœur de votre femme. Chaque coffret est une promesse de bonheur.</p>
+                <div class="gift-pack">
+                    <img src="https://images.unsplash.com/photo-1610403337992-094119f53c15?q=80&w=1974&auto=format&fit=crop" alt="Coffret cadeau bijou et parfum">
+                    <div class="gift-info" data-product-name="Coffret Amour Éternel">
+                        <h3>Coffret "Amour Éternel"</h3>
+                        <p>L'harmonie parfaite entre notre collier "Éclat d'Or" et un parfum floral envoûtant. Le cadeau idéal pour un anniversaire ou la Saint-Valentin.</p>
+                        <span class="price">790 MAD</span>
+                        <div class="buttons-container">
+                            <button class="whatsapp-button">Commander via WhatsApp</button>
+                            <button class="email-button">Commander par Email</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="suivi" class="container section">
+            <h2 class="section-title">Suivre Votre Commande</h2>
+            <p class="section-subtitle">Entrez votre numéro de commande pour démarrer une conversation avec nous.</p>
+            <div class="tracking-form">
+                <input type="text" id="order-number-input" placeholder="Votre numéro de commande (ex: 1234)">
+                <button id="track-order-button" class="cta-button">Suivre via WhatsApp</button>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <p>&copy; 2025 MM_Kleishop. Tous droits réservés.</p>
+            <p>Pour commander ou pour toute question, contactez-nous sur nos réseaux.</p>
+            <a href="https://www.instagram.com/mm_kleishop/" target="_blank" class="social-link">Suivez-nous sur Instagram</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
